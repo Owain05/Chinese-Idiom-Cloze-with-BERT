@@ -1,0 +1,6 @@
+chid_competition/
+models/
+output*/
+*.pt
+__pycache__/
+*.pyc

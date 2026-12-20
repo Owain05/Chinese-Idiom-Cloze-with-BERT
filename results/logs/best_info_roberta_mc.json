@@ -1,0 +1,28 @@
+{
+  "epoch": 2,
+  "dev_accuracy": 0.7336,
+  "args": {
+    "model_path": "./models/chinese-roberta-wwm-ext",
+    "train_txt": "./chid_competition/train.txt",
+    "train_csv": "./chid_competition/train_answer.csv",
+    "dev_txt": "./chid_competition/dev.txt",
+    "dev_csv": "./chid_competition/dev_answer.csv",
+    "output_dir": "./output",
+    "batch_size": 8,
+    "eval_batch_size": 16,
+    "epochs": 2,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "max_len": 128,
+    "grad_accum": 2,
+    "max_grad_norm": 1.0,
+    "fp16": true,
+    "num_workers": 4,
+    "max_train_samples": 100000,
+    "max_dev_samples": 5000,
+    "dropout": 0.1,
+    "seed": 42,
+    "log_every": 50
+  }
+}

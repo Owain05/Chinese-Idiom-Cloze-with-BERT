@@ -1,0 +1,4 @@
+model,description,test_correct,test_total,test_accuracy,out_correct,out_total,out_accuracy
+roberta_mc,"RoBERTa-wwm-ext, multiple-choice [CLS]",17001,23209,0.7325,18547,27704,0.6695
+macbert_mc,"MacBERT-base, multiple-choice [CLS]",16946,23209,0.7301,18534,27704,0.669
+roberta_mlm,"RoBERTa-wwm-ext, MLM cloze",15827,23209,0.6819,16655,27704,0.6012
